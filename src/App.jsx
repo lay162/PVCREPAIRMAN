@@ -36,8 +36,8 @@ const REVIEWS = [
 // --- Assets (in public folder) ---
 const LOGO_SRC = '/pvcrepair-logo.jpg';
 const BEFORE_AFTER = [
-  { before: '/image_a9831b.jpg', after: '/image_a98341.jpg', title: 'Window Hinge Restoration' },
-  { before: '/image_a98300.jpg', after: '/image_a98322.jpg', title: 'Mechanism Replacement' },
+  { before: '/BROKEN-FRAME-WINDOW.jpg', after: '/REPAIRED%20WINDOW.jpg', title: 'Window Hinge Restoration' },
+  { before: '/WINDOW-FRAMING.jpg', after: '/WINDOW-HINGES.jpg', title: 'Mechanism Replacement' },
 ];
 
 const SERVICE_ICONS = [Wrench, ShieldCheck, MapPin, Clock, ShieldCheck];
@@ -153,7 +153,7 @@ export default function App() {
             </div>
             <div className="w-full lg:w-1/2 relative mt-8 lg:mt-0 max-w-lg lg:max-w-none">
               <div className="relative rounded-[2rem] sm:rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white sm:rotate-2 hover:rotate-0 transition-transform duration-700 aspect-[4/5] lg:aspect-square">
-                <img src="/image_a98341.jpg" alt="uPVC Window Repair Merseyside" className="w-full h-full object-cover" />
+                <img src="/REPAIRED%20WINDOW.jpg" alt="uPVC Window Repair Merseyside" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                 <div className="absolute bottom-6 sm:bottom-10 left-6 sm:left-10 text-white">
                   <p className="font-black text-xl sm:text-2xl italic">&quot;Saved me £400 on a new window!&quot;</p>
